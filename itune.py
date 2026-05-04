@@ -1,5 +1,6 @@
 import requests
 import sys
+#what is sys actually for?
 
 if len(sys.argv) != 2:
     sys.exit()
